@@ -1,0 +1,26 @@
+llm:
+  provider: groq
+  fast_model: openai/gpt-oss-20b
+  main_model: openai/gpt-oss-120b
+  temperature: 0.0
+
+embeddings:
+  provider: huggingface
+  model: sentence-transformers/all-MiniLM-L6-v2
+
+vectordb:
+  provider: pinecone
+  index_name: crag-forge
+  cloud: aws
+  region: us-east-1
+
+chunking:
+  chunk_size: 800
+  chunk_overlap: 100
+
+retrieval:
+  top_k: 4
+
+web_search:
+  provider: tavily
+  max_results: 3

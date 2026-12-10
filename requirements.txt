@@ -1,0 +1,15 @@
+langgraph
+langchain
+langchain-community
+langchain-groq
+langchain-huggingface
+langchain-pinecone>=0.2
+langchain-text-splitters
+sentence-transformers
+pinecone
+tavily-python
+pypdf
+docx2txt
+pyyaml
+python-dotenv
+pydantic
